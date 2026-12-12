@@ -40,7 +40,7 @@
 		<PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.1" />
 		<PackageReference Include="ppy.SDL3-CS" Version="2026.1002.1" />
 		<PackageReference Include="SharpCompress" Version="0.50.1" />
-		<PackageReference Include="System.Text.Json" Version="10.0.3" />
+		<PackageReference Include="System.Text.Json" Version="10.0.16" />
 		<PackageReference Include="System.Drawing.Common" Version="10.0.3" Condition="'$(QuiverExcludeWindowsDrawing)' != 'true'" />
 		<PackageReference Include="NAudio" Version="2.2.1" Condition="$([MSBuild]::IsOSPlatform('Windows'))" />
 		<PackageReference Include="Velopack" Version="1.2.0" />
